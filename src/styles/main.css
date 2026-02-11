@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Google Sans', sans-serif; /* Cambiado a Google Sans */
+  font-size: 16px;
+  background: #ffffff;
+  line-height: 130%;
+  -webkit-font-smoothing: antialiased;
+  color: #000000;
+}
+
+.main {
+  background: white;
+  display: flex;
+  min-height: 100vh;
+}
+
+.Bar1, .Bar2 { /* Agregado el punto antes de las clases */
+  width: 32%;
+}
+
+.Bar1 {
+  position: relative; /* Corregido el uso de punto y coma */
+  overflow-y: auto;
+  padding: 60px;
+  
+}
+
+.Bar1_inner {
+  color: #000000;
+}
+
+.hello {
+  font-family: 'Google Sans', serif; /* Cambiado a Google Sans */
+  font-size: 30px;
+  color: gray;
+}
+
+.links {
+  color: #000000;
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.links:hover {
+  color: #000000; /* Color de los enlaces al pasar el ratón por encima */
+  
+  text-decoration: underline; /* Subraya el enlace al pasar el ratón por encima */
+}
+
+
+.button-rounded {
+  display: inline-block;
+  padding: 10px 20px;
+  color: rgb(0, 0, 0);
+  background-color: #ffffff; /* Color de fondo del botón */
+  text-align: center;
+  border-radius: 4px; /* Bordes redondeados */
+  border: 1.5px solid #000000; /* Grosor y color del borde */
+  text-decoration: none; /* Elimina el subrayado del enlace */
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.button-rounded:hover {
+  background-color: #000000; /* Color del botón al pasar el ratón por encima */
+  color: rgb(255, 255, 255);
+}
+
+
+
+.social-links {
+  color: #000000; /* Color de los enlaces */
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  font-size: 16px; /* Tamaño de fuente */
+  font-weight: bold;
+  margin-right: 6px;
+  transition: color 0.3s; /* Transición suave para el cambio de color */
+}
+
+.social-links:hover {
+  color: #000000; /* Color de los enlaces al pasar el ratón por encima */
+  text-decoration: underline; /* Subraya el enlace al pasar el ratón por encima */
+}
+
+
+
+.reproductor {
+  /* Agrega estilos según sea necesario */
+}
+
+.Bar2 {
+  width: 100%;
+}
+
+.aframe {
+  display: block;
+  border: 0;
+}
+
+@media screen and (max-width: 900px) {
+  .main { /* Corregido el nombre de la clase a .main */
+    flex-direction: column;
+  }
+
+  .Bar1, .Bar2 { /* Agregado el punto antes de las clases */
+    width: 100%;
+    min-height: 50vh;
+  }
+
+  .Bar1 {
+    padding: 30px;
+    width: auto;
+  }
+
+  .Bar2 {
+    height: 100vh;
+  }
+}
+
+
+.content {
+  position: absolute;
+  left: 2,2em;
+  bottom: 1.5em;
+  font-size: 16px;
+}
+
+
+.services {
+  font-size: 16px;
+  text-decoration: underline;
+}

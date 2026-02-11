@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+
+    <meta charset="UTF-8"/>
+    <title>21 Studio</title>
+    <meta name="description" content="Studio specialized in designing immersive 3D Websites and Augmented Reality (AR) experiences."/>
+
+    <meta itemprop="name" content="21"/>
+    <meta itemprop="description" content="Studio specialized in designing immersive 3D Websites and Augmented Reality (AR) experiences."/>
+    <meta itemprop="image" content="https://veintiuno.s3.us-east-2.amazonaws.com/assets/21logo.jpg"/>
+
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:site" content="@veintiuno.studio_"/>
+    <meta name="twitter:creator" content="@veintiuno.studio_"/>
+    <meta name="twitter:title" content="21"/>
+    <meta name="twitter:description" content="Studio specialized in designing immersive 3D Websites and Augmented Reality (AR) experiences."/>
+    <meta name="twitter:image" content="https://veintiuno.s3.us-east-2.amazonaws.com/assets/21logo.jpg"/>
+
+    <meta property="og:site_name" content="Juan Ramírez"/>
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://veintiuno.studio"/>
+    <meta property="og:title" content="21"/>
+    <meta property="og:description" content="Studio specialized in designing immersive 3D Websites and Augmented Reality (AR) experiences." />
+    <meta property="og:image" content="https://s3-us-west-2.amazonaws.com/juancrm.com/imageweb.jpg" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <link rel="icon" href="src/assets/icon.png" />
+
+    <link rel="stylesheet" href="src/styles/fonts.css">
+    <link rel="stylesheet" href="src/styles/juancrm.css">
+
+
+    <script src="https://aframe.io/releases/1.1.0/aframe.min.js"></script>
+
+    <script src="https://unpkg.com/aframe-cursor-teleport-component@1.0.0/dist/aframe-cursor-teleport-component.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/fernandojsg/aframe-teleport-controls/dist/aframe-teleport-controls.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/gh/mayognaise/aframe-gif-shader/dist/aframe-gif-shader.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mayognaise/aframe-gif-component/dist/aframe-gif-component.min.js"></script>
+
+
+    <!-- Interaction -->
+    <script src="https://unpkg.com/aframe-event-set-component@5.0.0/dist/aframe-event-set-component.min.js"></script>
+
+
+
+  </head>
+  <body>
+
+
+
+
+
+  <script>
+  AFRAME.registerComponent('foo', {
+  init: function() {
+  this.el.addEventListener('click', (e) => {
+  window.open('https://articulo.mercadolibre.com.ar/MLA-911481246-remera-21-studio-talle-unico-sin-genero-_JM?searchVariation=78473029955#searchVariation=78473029955&position=2&type=item&tracking_id=b30c7dc7-2685-4cf9-9b7f-b380d1ba1199');
+  })
+  }
+  })
+
+  AFRAME.registerComponent('probar', {
+  init: function() {
+  this.el.addEventListener('click', (e) => {
+  window.open('https://www.instagram.com/ar/439218350476115/');
+  })
+  }
+  })
+
+  AFRAME.registerComponent('tip', {
+  init: function() {
+  this.el.addEventListener('click', (e) => {
+  window.open('https://linktr.ee/21Studio');
+  })
+  }
+  })
+
+  </script>
+
+
+
+  <div id="splash">
+
+  <div class="titulo">
+    <img src="src/assets/splash/torus_2.gif" width="260" height="100" alt="">
+  </div>
+  <div class="loading"></div>
+  <div id="btnEnter" class="start-button">ENTER</div>
+
+  </div>
+
+
+
+    <a-scene cursor="rayOrigin: mouse"
+             raycaster="objects: .clickable"
+             renderer="colorManagement: true;"
+             vr-mode-ui="enabled: false"
+             device-orientation-permission-ui="denyButtonText: Rechazar; allowButtonText: Permitir; cancelButtonText: Entendido; deviceMotionMessage: Esta experiencia interactiva requiere acceso a los sensores de movimiento de tu dispositivo móvil.; mobileDesktopMessage: Configure su navegador para solicitar la versión móvil del sitio y luego vuelva a cargar la página para disfrutar del modo inmersivo.">
+
+        <!-- Asset Managment System -->
+        <a-assets>
+        <a-asset-item id="floor" src="src/assets/cuarto/cuarto.gltf"></a-asset-item>
+        <a-asset-item id="cielo" src="src/assets/cielo/cielo.gltf"></a-asset-item>
+        <a-asset-item id="21cartel" src="src/assets/elementos_cuarto/21_elemtentos_v3.gltf"></a-asset-item>
+        <a-asset-item id="21drone" src="src/assets/drone/21_drone.gltf"></a-asset-item>
+        <a-asset-item id="helice" src="src/assets/drone/helices/1izq_helice.gltf"></a-asset-item>
+        <a-asset-item id="aspiradora" src="src/assets/aspiradora/mini_aspiradora.gltf"></a-asset-item>
+        <img id="btn" src="src/assets/btn.png">
+        <img id="textoreme" src="src/assets/popups/textoreme.png">
+        <img id="textocaja" src="src/assets/popups/textocaja.png">
+        <img id="textodrone" src="src/assets/popups/textodrone.png">
+        <img id="textodonation" src="src/assets/popups/textodonation.png">
+        <img id="btncomprar" src="src/assets/popups/btncomprar.png">
+        <img id="btnprobar" src="src/assets/popups/btnprobar.png">
+        <img id="btndonar" src="src/assets/popups/btndonar.png">
+        <img id="sombra_aspiradora" src="src/assets/aspiradora/sombra.png">
+        <img id="caja" src="src/assets/gif/caja.gif">
+        <img id="reme" src="src/assets/gif/reme.gif">
+        <img id="tip" src="src/assets/gif/tip.gif">
+
+
+        </a-assets>
+
+
+
+        <!-- player -->
+        <a-entity id="cameraRig" position="0 0 0" cursor-teleport="cameraRig: #cameraRig; cameraHead: #head; collisionEntities: .collision; ignoreEntities: .clickable">
+          <a-entity id="head" position="0 1.5 0" camera look-controls="reverseMouseDrag: true"></a-entity>
+          <a-entity
+            laser-controls="hand: left"
+            raycaster="objects: .clickable; far: 100"
+            line="color: red; opacity: 0.75"
+            teleport-controls="
+              collisionEntities: #vr-collider;
+              cameraRig: #cameraRig;
+              teleportOrigin: #head;
+              button: thumbstick;
+              curveShootingSpeed: 8"></a-entity>
+          <a-entity
+            laser-controls="hand: right"
+            raycaster="objects: .clickable"
+            line="color: red; opacity: 0.75"
+            teleport-controls="
+              collisionEntities: #vr-collider;
+              cameraRig: #cameraRig;
+              teleportOrigin: #head;
+              button: thumbstick;
+              curveShootingSpeed: 8"></a-entity>
+        </a-entity>
+
+        <!-- scene model -->
+        <a-entity class="collision"
+                  gltf-model="#floor"
+                  position="0 0 -3"
+                  scale="0.5 0.5 0.5"
+                  shadow="cast:false; receive:true">
+                  </a-entity>
+
+        <!-- collision for vr teleport controls -->
+        <a-entity id="vr-collider" gltf-model="#floor" visible="false"></a-entity>
+
+
+        <!-- environment -->
+        <a-sky color="#c8ddf3"></a-sky>
+
+        <!-- Custom light / Ambient -->
+          <a-entity light="type: ambient;
+                          intensity:0.8">
+                    </a-entity>
+
+         <!-- scene model -->
+           <a-entity gltf-model="#cielo"
+                     position="0 0 0"
+                     scale="30 30 30"
+                     shadow="cast:false; receive:false"
+                     animation="resumeEvents:null; property: rotation; to: 0 -360 0; loop: true; dur: 50000; easing: linear">
+                     ></a-entity>
+
+                     <!-- caja
+                     <a-image  id="btn_caja"
+                                class="clickable"
+                                link="href:https://www.instagram.com/p/CLQ_7j0BMy0; on: click"
+                                src="#btn"
+                                position="0.151 1.070 -2.557"
+                                rotation="-45 0 0"
+                                scale="0.018 0.018 0.018"
+                                animation="property: scale ;  from:0.018 0.018 0.018;  to:0.020 0.020 0.020;  dir:  alternate; dur:  500;  easing:  easeInOutCubic;  loop: true; round: false; "
+                                width="4"
+                                height="4">
+                              </a-image> -->
+
+
+                              <!-- reme
+                              <a-image  id="btn_reme"
+                              class="clickable"
+                               link="href:https://www.instagram.com/p/CLSee2zBvlX/; on: click"
+                               src="#btn"
+                               position="-3.291 1.370 -4.087"
+                               rotation="0 -90 0"
+                               scale="0.018 0.018 0.018"
+                             animation="property: scale ;  from:0.018 0.018 0.018;  to:0.020 0.020 0.020;  dir:  alternate; dur:  500;  easing:  easeInOutCubic;  loop: true; round: false; "
+                               width="4"
+                               height="4">
+                              </a-image>-->
+
+
+
+
+                              <!-- btn caja -->
+
+                                <a-plane id="btn_caja"
+                                         src="#btn"
+                                         position="0.151 1.070 -2.557"
+                                         rotation="-45 0 0"
+                                         scale="0.018 0.018 0.018"
+                                         width="4"
+                                         height="4"
+                                         material="alphaTest: 0.39">
+
+                                         </a-plane>
+
+                                         <a-plane id="plane_textocaja"
+                                                  src="#textocaja"
+                                                  position="0.399 1.115 -2.467"
+                                                  rotation="0 0 0"
+                                                  material="alphaTest: 0.39; side:  double"
+                                                  scale="0.120 0.120 0.120"
+                                                  width="4"
+                                                  height="4">
+
+                                                     <!-- Gif
+                                                           <a-entity geometry="primitive:plane; width:1; height:1;"
+                                                                     scale="2.8 2.8 2.8"
+                                                                     position="0.168 0.181 0.052"
+                                                                     material="shader:gif; src:#caja; color:#ffffff">
+                                                           </a-entity>
+                                                           -->
+
+                                                  </a-plane>
+
+
+
+
+
+                              <!-- btn reme -->
+
+                              <a-plane id="btn_reme"
+                                         src="#btn"
+                                         position="-3.250 1.483 -3.930"
+                                         rotation="0 90 0"
+                                         scale="0.018 0.018 0.018"
+                                         width="4"
+                                         height="4"
+                                         material="alphaTest: 0.39"
+                                       ></a-plane>
+
+
+
+                                                  <a-plane id="plane_textoreme"
+                                                           src="#textoreme"
+                                                           position="-3.248 1.487 -3.656"
+                                                           rotation="0 90 0"
+                                                           material="alphaTest: 0.39; side:  double"
+                                                           scale="0.120 0.120 0.120"
+                                                           width="4"
+                                                           height="8"
+                                                           >
+
+                                                                    <!-- Gif -->
+                                                                    <a-entity geometry="primitive:plane; width:1; height:1"
+                                                                              scale="2.8 2.8 2.8"
+                                                                              position="-0.161 0.491 0.052"
+                                                                              material="shader:gif; src:#reme; alphaTest:0.39; color:#ffffff">
+                                                                    </a-entity>
+
+                                                                    <a-plane   id="btncompra"
+                                                                               class="clickable"
+                                                                               src="#btncomprar"
+                                                                               position="-0.161 -2.223 0.055"
+                                                                               rotation="0 0 0"
+                                                                               scale="0.26 0.26 0.26"
+                                                                               animation="property: scale ;  from:0.26 0.26 0.26;  to:0.27 0.27 0.27;  dir:  alternate; dur:  500;  easing:  easeInOutCubic;  loop: true; round: false; "
+                                                                               width="8"
+                                                                               height="4"
+                                                                               material="alphaTest: 0.39"
+                                                                               foo
+
+
+                                                                    ></a-plane>
+
+
+
+                                                           </a-plane>
+
+
+
+                                                           <!-- btn Ventana -->
+
+                                                           <a-plane id="btn_vetana"
+                                                                      src="#btn"
+                                                                      position="3.7 1.596 -2.071"
+                                                                      rotation="0 -90 0"
+                                                                      scale="0.018 0.018 0.018"
+                                                                      width="4"
+                                                                      height="4"
+                                                                      material="alphaTest: 0.39">
+                                                                      </a-plane>
+
+
+                                                            <a-plane id="plane_textodrone"
+                                                                     src="#textodrone"
+                                                                     position="3.7 1.6 -1.8"
+                                                                     rotation="0 -90 0"
+                                                                     material="alphaTest: 0.39; side:  double"
+                                                                     scale="0.120 0.120 0.120"
+                                                                     width="4"
+                                                                     height="8">
+
+                                                            <!-- Gif -->
+                                                             <a-entity geometry="primitive:plane; width:1; height:1"
+                                                                       scale="2.82 2.82 2.82"
+                                                                       position="0.152 0.491 0.052"
+                                                                       material="shader:gif; src:#caja; alphaTest:0.39; color:#ffffff">
+                                                                       </a-entity>
+
+                                                              <a-plane id="btnprobar"
+                                                                       class="clickable"
+                                                                       src="#btnprobar"
+                                                                       position="0.152 -2.223 0.055"
+                                                                       rotation="0 0 0"
+                                                                                                            scale="0.26 0.26 0.26"
+                                                                                                            animation="property: scale ;  from:0.26 0.26 0.26;  to:0.27 0.27 0.27;  dir:  alternate; dur:  500;  easing:  easeInOutCubic;  loop: true; round: false; "
+                                                                                                            width="8"
+                                                                                                            height="4"
+                                                                                                            material="alphaTest: 0.39"
+                                                                                                            probar
+
+
+                                                                                                 ></a-plane>
+
+
+
+                                                                                        </a-plane>
+
+
+
+
+                                                                                        <!-- btn tip-->
+
+                                                                                        <a-plane id="btn_reme"
+                                                                                                   src="#btn"
+                                                                                                   position="-3.8 1.24 -0.930"
+                                                                                                   rotation="0 90 0"
+                                                                                                   scale="0.018 0.018 0.018"
+                                                                                                   width="4"
+                                                                                                   height="4"
+                                                                                                   material="alphaTest: 0.39"
+                                                                                                 ></a-plane>
+
+
+
+                                                                                                            <a-plane id="plane_textoreme"
+                                                                                                                     src="#textodonation"
+                                                                                                                     position="-3.8 1.5 -0.656"
+                                                                                                                     rotation="0 90 0"
+                                                                                                                     material="alphaTest: 0.39; side:  double"
+                                                                                                                     scale="0.120 0.120 0.120"
+                                                                                                                     width="4"
+                                                                                                                     height="8"
+                                                                                                                     >
+
+                                                                                                                              <!-- Gif -->
+                                                                                                                              <a-entity geometry="primitive:plane; width:1; height:1"
+                                                                                                                                        scale="2.8 2.8 2.8"
+                                                                                                                                        position="-0.161 0.491 0.052"
+                                                                                                                                        material="shader:gif; src:#tip; alphaTest:0.39; color:#ffffff">
+                                                                                                                              </a-entity>
+
+                                                                                                                              <a-plane   id="btndonar"
+                                                                                                                                         class="clickable"
+                                                                                                                                         src="#btndonar"
+                                                                                                                                         position="-0.161 -2.223 0.055"
+                                                                                                                                         rotation="0 0 0"
+                                                                                                                                         scale="0.26 0.26 0.26"
+                                                                                                                                         animation="property: scale ;  from:0.26 0.26 0.26;  to:0.27 0.27 0.27;  dir:  alternate; dur:  500;  easing:  easeInOutCubic;  loop: true; round: false; "
+                                                                                                                                         width="8"
+                                                                                                                                         height="4"
+                                                                                                                                         material="alphaTest: 0.39"
+                                                                                                                                         tip
+
+
+                                                                                                                              ></a-plane>
+
+
+
+                                                                                                                     </a-plane>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <!-- scene model -->
+                         <a-entity gltf-model="#21cartel"
+                                   position="0 0 -3"
+                                   scale="0.5 0.5 0.5"
+                                  ></a-entity>
+
+                                  <a-entity id="1drone"
+                                  gltf-model="#21drone"
+                                            scale="0.5 0.48 0.5"
+                                            rotation="-15 45 0"
+                                            animation="property: position ;  from:4.8 1 -1;  to:4.8 1.2 -5; dur:  50000;  easing:  linear;  loop: true; round: false; "
+                                            >
+                                            <a-entity id="1izq"
+                                                      gltf-model="#helice"
+                                                      position="-0.231 0 -0.204"
+                                                      animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                      </a-entity>
+
+                                                      <a-entity id="2izq"
+                                                                gltf-model="#helice"
+                                                                position="-0.231 0 0.204"
+                                                                animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                                </a-entity>
+
+                                                                <a-entity id="1der"
+                                                                          gltf-model="#helice"
+                                                                          position="0.231 0 0.204"
+                                                                          animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                                          </a-entity>
+
+                                                                          <a-entity id="2der"
+                                                                                    gltf-model="#helice"
+                                                                                    position="0.231 0 -0.204"
+                                                                                    animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                                                    </a-entity>
+
+                                                                                    </a-entity>
+
+
+                                    <a-entity id="2drone"
+                                              gltf-model="#21drone"
+                                              scale="0.5 0.48 0.5"
+                                              rotation="15 -45 0"
+                                              animation="property: position ;  from:9.8 0.482 -7.4;  to:9.8 0.56 -1; dur:  50000;  easing:  linear;  loop: true; round: false;" >
+                                              <a-entity id="1izq"
+                                              gltf-model="#helice"
+                                              position="-0.231 0 -0.204"
+                                              animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                              </a-entity>
+
+                                              <a-entity id="2izq"
+                                                        gltf-model="#helice"
+                                                        position="-0.231 0 0.204"
+                                                        animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                        </a-entity>
+
+                                                        <a-entity id="1der"
+                                                                  gltf-model="#helice"
+                                                                  position="0.231 0 0.204"
+                                                                  animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                                  </a-entity>
+
+                                                                  <a-entity id="2der"
+                                                                  gltf-model="#helice"
+                                                                  position="0.231 0 -0.204"
+                                                                  animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50;  easing:linear;  loop: true; round: false;">
+                                                                  </a-entity>
+
+
+                                            </a-entity>
+
+
+                                            <a-entity id="aspiradora_base"
+                                                      position="-0.077 0 -3.380"
+                                                      animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  50000;  easing:linear;  loop: true; round: false;">
+
+
+                                                      <a-entity id="aspiradora"
+                                                      gltf-model="#aspiradora"
+                                                      scale="0.5 0.5 0.5"
+                                                      position="2.1 0 0"
+                                                      animation="property: rotation ;  from:0 0 0;  to:0 360 0; dur:  5000;  easing:linear;  loop: true; round: false;">
+                                                      </a-entity>
+
+                                                      <a-plane id="s_aspiradora"
+                                                               src="#sombra_aspiradora"
+                                                               position="2.007 0.047 -0.056"
+                                                               rotation="90 0 0"
+                                                               material="alphaTest: 0; side:  double"
+                                                               opacity="0.2"
+                                                               scale="0.6 0.6 0.6"
+                                                               width="1"
+                                                               height="1"
+                                                               >
+
+                                                      </a-entity>
+
+
+
+
+
+
+
+
+      </a-scene>
+
+
+  </body>
+
+  <script src="src/scripts/juancrm.js"></script>
+
+
+
+
+
+</html>

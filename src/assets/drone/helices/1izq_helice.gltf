@@ -1,0 +1,394 @@
+{
+    "asset" : {
+        "generator" : "Khronos glTF Blender I/O v1.5.17",
+        "version" : "2.0"
+    },
+    "scene" : 1,
+    "scenes" : [
+        {
+            "name" : "arnes"
+        },
+        {
+            "extras" : {
+                "glTF2ExportSettings" : {
+                    "export_animations" : 1,
+                    "export_cameras" : 0,
+                    "export_colors" : 1,
+                    "export_extras" : 1,
+                    "export_force_sampling" : 0,
+                    "export_format" : "GLTF_SEPARATE",
+                    "export_image_format" : "AUTO",
+                    "export_lights" : 0,
+                    "export_morph" : 1,
+                    "export_normals" : 1,
+                    "export_skins" : 1,
+                    "export_texcoords" : 1,
+                    "export_texture_dir" : "drone",
+                    "export_yup" : 1,
+                    "use_selection" : 1
+                }
+            },
+            "name" : "bake",
+            "nodes" : [
+                0
+            ]
+        },
+        {
+            "name" : "Drone"
+        },
+        {
+            "extras" : {
+                "glTF2ExportSettings" : {
+                    "export_animations" : 1,
+                    "export_cameras" : 0,
+                    "export_colors" : 1,
+                    "export_extras" : 1,
+                    "export_force_sampling" : 0,
+                    "export_format" : "GLTF_EMBEDDED",
+                    "export_image_format" : "AUTO",
+                    "export_lights" : 0,
+                    "export_morph" : 1,
+                    "export_normals" : 1,
+                    "export_skins" : 1,
+                    "export_texcoords" : 1,
+                    "export_yup" : 1,
+                    "use_selection" : 1
+                }
+            },
+            "name" : "rig_reme",
+            "nodes" : [
+                10
+            ]
+        },
+        {
+            "extras" : {
+                "glTF2ExportSettings" : {
+                    "export_animations" : 1,
+                    "export_cameras" : 0,
+                    "export_colors" : 1,
+                    "export_extras" : 1,
+                    "export_force_sampling" : 0,
+                    "export_format" : "GLTF_EMBEDDED",
+                    "export_image_format" : "AUTO",
+                    "export_lights" : 0,
+                    "export_morph" : 1,
+                    "export_normals" : 1,
+                    "export_skins" : 1,
+                    "export_texcoords" : 1,
+                    "export_yup" : 1,
+                    "use_selection" : 1
+                }
+            },
+            "name" : "Scene"
+        }
+    ],
+    "nodes" : [
+        {
+            "extras" : {
+                "sparkar_optimization" : {
+                    "InvertedReducePercentage" : 0
+                },
+                "spark_blender_addon" : 1
+            },
+            "mesh" : 0,
+            "name" : "Circle.004_0.003",
+            "scale" : [
+                0.4229575991630554,
+                0.4229575991630554,
+                0.4229575991630554
+            ],
+            "translation" : [
+                -0.0001805424690246582,
+                2.41123366355896,
+                -0.0006591081619262695
+            ]
+        },
+        {
+            "name" : "Bone.001",
+            "rotation" : [
+                -2.0831294023082592e-07,
+                -1.417673018977439e-07,
+                0.02733979932963848,
+                0.9996262192726135
+            ],
+            "scale" : [
+                0.9999999403953552,
+                0.9999999403953552,
+                0.9999999403953552
+            ],
+            "translation" : [
+                9.893140884287277e-08,
+                1.132149577140808,
+                -5.622971421814782e-09
+            ]
+        },
+        {
+            "children" : [
+                1
+            ],
+            "name" : "Bone",
+            "rotation" : [
+                3.0185727695197784e-08,
+                -7.83826763495199e-08,
+                0.15887756645679474,
+                0.987298309803009
+            ],
+            "scale" : [
+                0.9999999403953552,
+                0.9999999403953552,
+                0.9999998807907104
+            ],
+            "translation" : [
+                -0.9622012376785278,
+                0.04188511520624161,
+                0.2562277913093567
+            ]
+        },
+        {
+            "name" : "Bone.006",
+            "rotation" : [
+                -0.12072093039751053,
+                -0.16333431005477905,
+                0.09714557230472565,
+                0.9743260145187378
+            ],
+            "translation" : [
+                3.219640376528332e-08,
+                1.966201901435852,
+                3.747835819467582e-09
+            ]
+        },
+        {
+            "children" : [
+                3
+            ],
+            "name" : "Bone.005",
+            "rotation" : [
+                -8.289113395676395e-09,
+                -7.648662259107653e-10,
+                -0.017623674124479294,
+                0.9998447895050049
+            ],
+            "scale" : [
+                0.9999999403953552,
+                0.9999999403953552,
+                1
+            ],
+            "translation" : [
+                3.505342682785795e-10,
+                1.1107078790664673,
+                1.9781911220206894e-08
+            ]
+        },
+        {
+            "children" : [
+                4
+            ],
+            "name" : "Bone.004",
+            "rotation" : [
+                -6.754862447166943e-09,
+                -2.3606165910905474e-08,
+                -0.019007880240678787,
+                0.9998193383216858
+            ],
+            "translation" : [
+                -1.0725642596298712e-11,
+                1.1109700202941895,
+                8.579811527908987e-09
+            ]
+        },
+        {
+            "children" : [
+                5
+            ],
+            "name" : "Bone.003",
+            "rotation" : [
+                -2.9530710321523657e-07,
+                -2.5638538403427447e-08,
+                0.005070803686976433,
+                0.9999872446060181
+            ],
+            "scale" : [
+                1.0000001192092896,
+                1.0000001192092896,
+                1
+            ],
+            "translation" : [
+                -2.936732412806009e-09,
+                1.132149577140808,
+                3.6639378198088934e-09
+            ]
+        },
+        {
+            "children" : [
+                6
+            ],
+            "name" : "Bone.002",
+            "rotation" : [
+                -3.414300664417169e-08,
+                -6.512129857583204e-08,
+                0.0057974099181592464,
+                0.9999831914901733
+            ],
+            "scale" : [
+                0.9999999403953552,
+                1,
+                1
+            ],
+            "translation" : [
+                0.001627146964892745,
+                0.037491120398044586,
+                0.2562274932861328
+            ]
+        },
+        {
+            "name" : "Bone.008",
+            "rotation" : [
+                0.0325373075902462,
+                -0.10721080750226974,
+                -0.0035904492251574993,
+                0.9936972856521606
+            ],
+            "scale" : [
+                1,
+                1.0000001192092896,
+                0.9999999403953552
+            ],
+            "translation" : [
+                3.100346646078833e-09,
+                1.3118796348571777,
+                -2.963871459371603e-08
+            ]
+        },
+        {
+            "children" : [
+                8
+            ],
+            "name" : "Bone.007",
+            "rotation" : [
+                -0.15904073417186737,
+                -0.6898689866065979,
+                -0.15865474939346313,
+                0.6881973147392273
+            ],
+            "scale" : [
+                1,
+                1.000000238418579,
+                1.0000001192092896
+            ],
+            "translation" : [
+                1.084179162979126,
+                0.05813820660114288,
+                0.25622713565826416
+            ]
+        },
+        {
+            "children" : [
+                2,
+                7,
+                9
+            ],
+            "name" : "Armature.001",
+            "rotation" : [
+                0,
+                0,
+                -1,
+                4.5964805312631585e-14
+            ],
+            "scale" : [
+                0.17603947222232819,
+                0.17603947222232819,
+                0.17603947222232819
+            ],
+            "translation" : [
+                -0.0006141494959592819,
+                1.8124786615371704,
+                -0.045106153935194016
+            ]
+        }
+    ],
+    "materials" : [
+        {
+            "doubleSided" : true,
+            "name" : "pale.002",
+            "pbrMetallicRoughness" : {
+                "baseColorFactor" : [
+                    0.0030954736284911633,
+                    0.0030954736284911633,
+                    0.0030954736284911633,
+                    1
+                ],
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.6000000238418579
+            }
+        }
+    ],
+    "meshes" : [
+        {
+            "name" : "Circle.004_0.003",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 0,
+                        "NORMAL" : 1
+                    },
+                    "indices" : 2,
+                    "material" : 0
+                }
+            ]
+        }
+    ],
+    "accessors" : [
+        {
+            "bufferView" : 0,
+            "componentType" : 5126,
+            "count" : 122,
+            "max" : [
+                0.07091128826141357,
+                0.0343761146068573,
+                0.2188197672367096
+            ],
+            "min" : [
+                -0.06969256699085236,
+                -0.033476322889328,
+                -0.21958497166633606
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 1,
+            "componentType" : 5126,
+            "count" : 122,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 2,
+            "componentType" : 5123,
+            "count" : 696,
+            "type" : "SCALAR"
+        }
+    ],
+    "bufferViews" : [
+        {
+            "buffer" : 0,
+            "byteLength" : 1464,
+            "byteOffset" : 0
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 1464,
+            "byteOffset" : 1464
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 1392,
+            "byteOffset" : 2928
+        }
+    ],
+    "buffers" : [
+        {
+            "byteLength" : 4320,
+            "uri" : "1izq_helice.bin"
+        }
+    ]
+}

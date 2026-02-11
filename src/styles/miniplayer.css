@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'NeueBit-Bold', sans-serif;
+  font-size: 20px;
+  margin: 0;
+}
+
+
+/* styling the outer music container */
+.music-container {
+  background-color: rgba(245, 210, 255, 0.9);
+  display: flex;
+  padding: 5px 24px;
+  position: absolute;
+  bottom:0px;
+  margin: 0px 0;
+  z-index: 10;
+  border-radius: 6px 6px 0 0;
+
+
+}
+
+@media screen and (max-width: 900px){
+
+
+  .music-container {
+
+   padding: 0px 53px;
+   font-size: 16px;
+
+  }
+
+  .img-container {
+    padding: 50px 95px 5px 20px;
+  }
+
+  .img-container img{
+    padding: 12px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  }
+
+
+.img-container {
+  position: relative;
+  width: 105px;
+}
+
+/* using animation to make the image rotate continiously when music is playing */
+.img-container img {
+  border-radius: 50%;
+  object-fit: cover;
+  height: 105px;
+  width: inherit;
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  animation: rotate 5s linear infinite;
+
+  animation-play-state: paused;
+}
+
+/* making sure the image rotates only when the music is playing */
+.music-container.play .img-container img {
+  animation-play-state: running;
+}
+
+/* creating the animation keyframe and setting the image to rotate 360 degrees continiously */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  padding: 10px;
+}
+
+/* styling the navigation buttons */
+.action-btn {
+  background: rgba(245, 210, 255, 0.1);
+  color: black;
+  border: 0;
+  border-radius: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0 20px;
+}
+
+.action-btn.action-btn-big {
+  font-size: 20px;
+  border-radius: 5px;
+  outline: none;
+  color: white;
+}
+
+.action-btn:focus {
+  outline: 0;
+
+}
+
+/* styling the music-info div by placing it under the music container */
+.music-info {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 20px 20px 0 0;
+  position: absolute;
+  top: 0;
+  left: 20px;
+  width: calc(100% - 40px);
+  padding: 22px 39px 10px 150px;
+  opacity: 1;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in, opacity 0.3s ease-in;
+  z-index: 0;
+}
+
+/* making the music info pop up when the music playing using the transform property*/
+.music-container.play .music-info {
+  opacity: 1;
+  transform: translateY(-100%);
+}
+
+.music-info h4 {
+  margin: 0;
+}
+
+/* styling the song progress container */
+.progress-container {
+  background: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px 0;
+  height: 4px;
+  width: 100%;
+}
+
+/* styling the actual progress bar and making it flow along with the song*/
+.progress {
+  background-color: rgba(245, 210, 255, 0.95);
+  border-radius: 5px;
+  height: 100%;
+  width: 0%;
+  transition: width 0.1s linear;
+}
